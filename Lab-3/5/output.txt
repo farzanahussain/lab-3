@@ -1,0 +1,51 @@
+#include -> ID
+<stdio -> ID
+.h -> ID
+>
+int -> INT
+main -> ID
+( -> LP
+) -> RP
+{ -> LB
+
+int -> INT
+a -> ID
+= -> ASSIGN
+10 -> NUMBER
+,b -> ID
+= -> ASSIGN
+20 -> NUMBER
+,temp -> ID
+; -> SEMI
+
+temp -> ID
+= -> ASSIGN
+a -> ID
+; -> SEMI
+
+a -> ID
+= -> ASSIGN
+b -> ID
+; -> SEMI
+
+b -> ID
+= -> ASSIGN
+temp -> ID
+; -> SEMI
+
+printf -> ID
+( -> LP
+"%d -> ID
+%d -> ID
+\n -> ID
+",a -> ID
+,b -> ID
+) -> RP
+; -> SEMI
+
+return -> ID
+0 -> NUMBER
+; -> SEMI
+
+} -> RB
+
